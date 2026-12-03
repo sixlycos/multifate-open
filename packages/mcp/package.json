@@ -1,0 +1,42 @@
+{
+  "name": "@multifate/mcp",
+  "version": "1.0.0",
+  "mcpName": "com.multifate/mcp",
+  "description": "MCP server that casts Zi Wei Dou Shu and Da Liu Ren charts with deterministic engines, so agents call a tool instead of computing charts from memory.",
+  "license": "MIT",
+  "author": "Multifate <opensource@multifate.com>",
+  "homepage": "https://multifate.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sixlycos/multifate-open.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": { "url": "https://github.com/sixlycos/multifate-open/issues" },
+  "keywords": ["mcp", "model context protocol", "ziwei", "zi wei dou shu", "purple star astrology", "daliuren", "da liu ren", "chinese astrology"],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": { "multifate-mcp": "./dist/bin.js" },
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "@multifate/daliuren-engine": "^1.0.0",
+    "@multifate/ziwei-engine": "^1.0.0",
+    "zod": "^3.25.0"
+  }
+}

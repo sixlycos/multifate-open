@@ -1,0 +1,23 @@
+{
+  "name": "multifate-open",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Open-source Zi Wei Dou Shu and Da Liu Ren calculation engines and an MCP server by Multifate.",
+  "license": "MIT",
+  "author": "Multifate <opensource@multifate.com>",
+  "workspaces": ["packages/ziwei-engine", "packages/daliuren-engine", "packages/mcp"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "npm run build -w @multifate/ziwei-engine -w @multifate/daliuren-engine && npm run build -w @multifate/mcp",
+    "test": "npm test --workspaces --if-present",
+    "test:parity": "npm run test:parity --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "pack:check": "npm pack --dry-run --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

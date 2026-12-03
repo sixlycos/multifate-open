@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.multifate/mcp",
+  "title": "Multifate chart calculator",
+  "description": "Zi Wei Dou Shu and Da Liu Ren chart calculators by Multifate: exact palaces, stars and plates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://multifate.com",
+  "repository": {
+    "url": "https://github.com/sixlycos/multifate-open",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://multifate.com/mcp"
+    }
+  ]
+}

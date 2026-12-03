@@ -1,0 +1,41 @@
+{
+  "name": "@multifate/ziwei-engine",
+  "version": "1.0.0",
+  "description": "Deterministic Zi Wei Dou Shu (紫微斗数) chart engine: twelve palaces, stars, brightness, four transformations, life and body palace, decade periods.",
+  "license": "MIT",
+  "author": "Multifate <opensource@multifate.com>",
+  "homepage": "https://multifate.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sixlycos/multifate-open.git",
+    "directory": "packages/ziwei-engine"
+  },
+  "bugs": { "url": "https://github.com/sixlycos/multifate-open/issues" },
+  "keywords": ["ziwei", "zi wei dou shu", "purple star astrology", "chinese astrology", "divination", "calculation", "mcp"],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "test:parity": "node --import tsx --test parity/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "0.5.1",
+    "iztro": "2.6.0",
+    "lunar-javascript": "1.7.7"
+  }
+}
