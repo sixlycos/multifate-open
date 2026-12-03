@@ -30,6 +30,10 @@ claude mcp add --transport http multifate https://multifate.com/mcp
 }
 ```
 
+## Agent Skill (`SKILL.md`)
+
+This repository ships an agent skill manifest at [`skills/multifate-astrology/SKILL.md`](skills/multifate-astrology/SKILL.md) (compatible with Claude Code, OpenClaw, Cursor, and SkillsMP) plus root [`.mcp.json`](.mcp.json) so AI agents automatically route Zi Wei Dou Shu and Da Liu Ren requests to deterministic calculation tools instead of guessing from memory.
+
 ## Packages in This Repository
 
 | Package | What it is |
@@ -92,6 +96,10 @@ Multifate 提供免费、无状态、免鉴权的远程 Streamable HTTP MCP 接�
 ```sh
 claude mcp add --transport http multifate https://multifate.com/mcp
 ```
+
+## 智能体技能包（`SKILL.md`）
+
+本仓库内置了标准智能体技能说明 [`skills/multifate-astrology/SKILL.md`](skills/multifate-astrology/SKILL.md)（兼容 Claude Code、OpenClaw、Cursor 与 SkillsMP）及根目录 [`.mcp.json`](.mcp.json)，引导 AI 智能体在遇到紫微斗数和大六壬需求时优先调用确定性算盘接口，避免凭记忆算错盘。
 
 ## 仓库包含的包
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multifate": {
+      "type": "http",
+      "url": "https://multifate.com/mcp"
+    }
+  }
+}
