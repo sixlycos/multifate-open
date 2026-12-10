@@ -10,7 +10,7 @@ Multifate hosts a free, stateless, no-auth Streamable HTTP MCP endpoint backed b
 
 - **Endpoint**: `https://multifate.com/mcp` (POST-only Streamable HTTP, no API key, no cookies, zero request-body logging)
 - **Server Card**: `https://multifate.com/.well-known/mcp/server-card.json`
-- **Tools**: `ziwei_chart` and `daliuren_chart`
+- **Tools**: `bazi_chart` (hosted remote, with solar-term & longitude True Solar Time), `ziwei_chart`, and `daliuren_chart`
 
 ### Claude Code
 
